@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Turnos</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <h1>Sistema de Gestión de Turnos</h1>
+    <div id="panel-entrada">
+        <input type="text" id="nombre" placeholder="Ingrese nombre del cliente">
+        <button id="btnAnotar">Anotar</button>
+        <button id="btnAtender">Atender Siguiente</button>
+        <button id="btnReset">Reiniciar Día</button>
+    </div>
+    <button id="btnPausa">Pausar Entrada</button>
+    <div id="visor">---</div>
+    <div id="contador">Turnos pendientes: 0</div>
+    <div id="lista-contenedor">
+        <h3>Lista de Espera</h3>
+        <ul id="lista"></ul>
+    </div>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>
